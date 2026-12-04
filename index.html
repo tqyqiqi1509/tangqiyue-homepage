@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Qiyue Tang — affiliation, arXiv papers, and AI-assisted mathematics."><title>Qiyue Tang | Mathematics</title><link rel="icon" href="./favicon.svg"><link rel="stylesheet" href="./style.css?v=posting-note"><script src="./format.js?v=posting-note" defer></script><script src="./main.js?v=research-workflow" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Qiyue Tang — affiliation, arXiv papers, and AI-assisted mathematics."><title>Qiyue Tang | Mathematics</title><link rel="icon" href="./favicon.svg"><link rel="stylesheet" href="./style.css?v=workflow-buttons"><script src="./format.js?v=posting-note" defer></script><script src="./main.js?v=workflow-buttons" defer></script></head>
 <body><a class="skip" href="#content">Skip to content</a><div class="page">
 <header class="sidebar"><a class="identity" href="#about"><h1 id="name">Qiyue Tang</h1></a><p class="subtitle">Mathematics</p>
 <nav aria-label="Main navigation"><a href="#about" aria-current="page"><span>01</span>About Me</a><a href="#publications"><span>02</span>Preprints</a><a href="#ai-results"><span>03</span>AI-generated Results</a><a href="#research-workflow"><span>04</span>Research Workflow</a></nav>
@@ -8,5 +8,69 @@
 <section id="about" aria-labelledby="about-heading"><p class="eyebrow">01 / PROFILE</p><h2 id="about-heading">About Me</h2><p id="short-bio" class="short-bio">I am a third-year undergraduate majoring in Mathematics and Applied Mathematics.</p><div class="profile-block"><h3>Affiliation</h3><p id="affiliation"></p><div id="biography"></div><p id="education-empty" class="empty" hidden>Affiliation details will be added here.</p></div><div class="profile-block"><h3>Email</h3><a id="email" hidden></a><p id="email-empty" class="empty">Email address will be added here.</p></div></section>
 <section id="publications" aria-labelledby="publications-heading" hidden><p class="eyebrow">02 / RESEARCH</p><h2 id="publications-heading">Preprints</h2><p class="section-note">Preprints available on arXiv.</p><ol id="publication-list" class="entries"></ol><p id="publication-empty" class="empty">No preprints have been added yet.</p></section>
 <section id="ai-results" aria-labelledby="ai-heading" hidden><p class="eyebrow">03 / AI-ASSISTED MATHEMATICS</p><h2 id="ai-heading">AI-generated results are not fully verified by a human</h2><p class="notice">Why this section? <a class="explanation-link" href="#ai-about">See this page</a>.</p><p class="notice">How do I obtain these papers and ensure their correctness as far as possible? See <a class="explanation-link" href="#research-workflow">Research Workflow</a>.</p><h3 class="papers-heading">Papers &amp; Results</h3><div id="ai-list" class="results"></div><p id="ai-empty" class="empty">No AI-generated results have been added yet.</p></section>
-<section id="ai-about" aria-labelledby="ai-about-heading" hidden><p class="eyebrow">ABOUT THIS SECTION</p><h2 id="ai-about-heading">Why this section?</h2><div id="ai-about-body" class="explanation"></div><a href="#ai-results">Back to AI-generated Results</a></section><section id="research-workflow" aria-labelledby="research-workflow-heading" hidden><p class="eyebrow">04 / RESEARCH WORKFLOW</p><h2 id="research-workflow-heading">Research Workflow</h2><section class="profile-block" aria-labelledby="prompt-heading"><h3 id="prompt-heading">Prompt</h3></section><section class="profile-block" aria-labelledby="workflow-heading"><h3 id="workflow-heading">Workflow</h3></section><section class="profile-block" aria-labelledby="rethlas-osv-heading"><h3 id="rethlas-osv-heading">About Rethlas-OSV</h3></section></section><footer><span id="footer-name">Qiyue Tang</span></footer></main></div></body></html>
+<section id="ai-about" aria-labelledby="ai-about-heading" hidden><p class="eyebrow">ABOUT THIS SECTION</p><h2 id="ai-about-heading">Why this section?</h2><div id="ai-about-body" class="explanation"></div><a href="#ai-results">Back to AI-generated Results</a></section><section id="research-workflow" aria-labelledby="research-workflow-heading" hidden>
+<p class="eyebrow">04 / RESEARCH WORKFLOW</p>
+<h2 id="research-workflow-heading">Research Workflow</h2>
+<div class="workflow-buttons" aria-label="Research workflow topics">
+<a class="workflow-button" href="#prompt">Prompt</a>
+<a class="workflow-button" href="#workflow">Workflow</a>
+<a class="workflow-button" href="#rethlas-osv">About Rethlas-OSV</a>
+</div>
+</section>
+<section id="prompt" aria-labelledby="prompt-heading" hidden>
+<p class="section-note">For reference only. You can adapt and refine these prompts to suit your own needs.</p>
+<h2 id="prompt-heading">Prompt</h2>
+<h3>1. Asking AI to tackle a mathematical problem</h3>
+<p>Using ChatGPT-6-Pro as an example, see Section 8 of <a href="https://hexagonmath.org/pdf/2611.01435v1#page=18">A new proof of the Hall polynomial conjecture</a>.</p>
+<h3>2. Asking AI to write a mathematical paper</h3>
+<p>Using ChatGPT-6-Pro / Codex as examples, see also Section 8 of <a href="https://hexagonmath.org/pdf/2611.01435v1#page=18">A new proof of the Hall polynomial conjecture</a>.</p>
+<div class="prompt-text">
+<p>Launch subagents to conduct parallel reviews. Use many subagents and rotate them frequently.</p>
+<ol>
+<li>Confirm that we have fully disproved or proved the main theorem, without adding any conditions.</li>
+<li>The introduction must be detailed. Consult papers by researchers who worked on the topic, especially early papers such as those by the people who posed the problem, and give a detailed account of its historical background and progress.</li>
+</ol>
+<p>Then revise the manuscript according to the following requirements.</p>
+<p>First, conduct a comprehensive literature search to establish novelty.</p>
+<ol>
+<li>Use the format of a mathematical research paper.</li>
+<li>Before writing, subject every argument intended for the main text to a rigorous adversarial review. Write only after completing that review.</li>
+<li>Make the paper complete. Include every detail of the mathematical reasoning and proofs, while keeping explanatory prose and organizational text concise.</li>
+</ol>
+<p>Read every word and sentence in order and check the following points.</p>
+<ol>
+<li>Remove AI-style sentences, especially from the title and abstract. Simply state what we prove or obtain.</li>
+<li>Check the notation for pointless substitutions or aliases, such as introducing A = B without a purpose. Is any notation used before it is defined? If so, provide its definition. Audit these issues rigorously throughout the manuscript and simplify the notation.</li>
+<li>Is the language wordy? Are there inflated or repetitive statements? Keep the prose concise.</li>
+<li>Are the mathematical arguments sufficiently self-contained? Have any details been glossed over, whether nontrivial calculations or mathematical deductions?</li>
+<li>Before producing the output, conduct another adversarial review. Remove AI-style sentences and defensive statements, such as “we have not proved…” or “we have not assumed…”.</li>
+</ol>
+<p>After finishing, bring in a fresh group of subagents. Again, use many subagents and rotate them frequently.</p>
+<ol>
+<li>Use the format of a mathematical research paper.</li>
+<li>Before writing, subject every argument intended for the main text to a rigorous adversarial review. Write only after completing that review.</li>
+<li>Make the paper complete. Include every detail of the mathematical reasoning and proofs, while keeping explanatory prose and organizational text concise.</li>
+</ol>
+<p>Read every word and sentence carefully.</p>
+<ol>
+<li>Remove AI-style sentences, especially from the title and abstract. Simply state what we prove or obtain.</li>
+</ol>
+<p>Read through the paper step by step. Check for the following issues and correct any that you find.</p>
+<ol start="2">
+<li>Check the notation for pointless substitutions or aliases, such as introducing A = B without a purpose. Is any notation used before it is defined? If so, provide its definition. Audit these issues rigorously throughout the manuscript and simplify the notation.</li>
+<li>Is the language wordy? Are there inflated or repetitive statements? Keep the prose concise.</li>
+<li>Are the mathematical arguments sufficiently self-contained? Have any details been glossed over, whether nontrivial calculations or mathematical deductions?</li>
+<li>Before producing the output, conduct another adversarial review. Remove AI-style sentences and defensive statements, such as “we have not proved…” or “we have not assumed…”.</li>
+</ol>
+</div>
+<a href="#research-workflow">Back to Research Workflow</a>
+</section>
+<section id="workflow" aria-labelledby="workflow-heading" hidden>
+<h2 id="workflow-heading">Workflow</h2>
+<a href="#research-workflow">Back to Research Workflow</a>
+</section>
+<section id="rethlas-osv" aria-labelledby="rethlas-osv-heading" hidden>
+<h2 id="rethlas-osv-heading">About Rethlas-OSV</h2>
+<a href="#research-workflow">Back to Research Workflow</a>
+</section><footer><span id="footer-name">Qiyue Tang</span></footer></main></div></body></html>
 
