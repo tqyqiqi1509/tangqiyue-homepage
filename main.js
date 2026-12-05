@@ -32,15 +32,16 @@ async function loadHomepage(){
  }
  $('ai-empty').hidden=content.aiResults.length>0;
  for(const [index,item] of content.aiResults.entries()){
- if(item.hexagonUrl){
-   const paper=link('Hexagon: '+item.hexagonUrl.split('/').pop(),item.hexagonUrl);
+ if(item.hexagonUrl||item.aixivUrl){
+   const primaryUrl=item.hexagonUrl||item.aixivUrl;
+   const paper=link((item.hexagonUrl?'Hexagon: ':'aiXiv: ')+primaryUrl.split('/').pop(),primaryUrl);
    if(paper){
      const entry=el('article','','hexagon-result');
      const heading=el('h4','','hexagon-result-heading');
      heading.append(el('span',String(index+1).padStart(2,'0'),'result-number'),el('span',item.title,'entry-title'));
      const resources=el('p','','hexagon-result-link');
      resources.append(paper);
-     if(item.aixivUrl)resources.append(document.createTextNode(' · '),link('aiXiv: '+item.aixivUrl.split('/').pop(),item.aixivUrl));
+     if(item.hexagonUrl&&item.aixivUrl)resources.append(document.createTextNode(' · '),link('aiXiv: '+item.aixivUrl.split('/').pop(),item.aixivUrl));
      entry.append(heading,resources);
      if(item.note)entry.append(rich('p','**Note:** '+item.note,'hexagon-result-note'));
      if(item.verification)entry.append(rich('p','**Verification:** '+item.verification,'hexagon-result-note'));
