@@ -40,6 +40,7 @@ async function loadHomepage(){
      heading.append(el('span',String(index+1).padStart(2,'0'),'result-number'),el('span',item.title,'entry-title'));
      const resources=el('p','','hexagon-result-link');
      resources.append(paper);
+     if(item.aixivUrl)resources.append(document.createTextNode(' · '),link('aiXiv: '+item.aixivUrl.split('/').pop(),item.aixivUrl));
      entry.append(heading,resources);
      if(item.note)entry.append(rich('p','**Note:** '+item.note,'hexagon-result-note'));
      if(item.verification)entry.append(rich('p','**Verification:** '+item.verification,'hexagon-result-note'));
