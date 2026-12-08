@@ -35,3 +35,5 @@ nav a,nav a span,nav a[aria-current],.notice .explanation-link{color:#2864b4}nav
 .prompt-text ol{padding-left:24px;margin:14px 0 22px}
 .prompt-text li{margin-bottom:12px}
 @media(max-width:760px){.prompt-text{padding:18px}}
+
+nav a > span{flex:0 0 2ch;white-space:nowrap;overflow-wrap:normal}
