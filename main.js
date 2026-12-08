@@ -1,7 +1,7 @@
 'use strict';
 const $ = id => document.getElementById(id);
 function selectSection(){
- const id=['about','publications','ai-results','ai-about','research-workflow','prompt','workflow','rethlas-osv'].includes(location.hash.slice(1))?location.hash.slice(1):'about';
+ const id=['about','publications','ai-results','ai-about','research-workflow','prompt','workflow','rethlas-osv','ai-discovery'].includes(location.hash.slice(1))?location.hash.slice(1):'about';
  const navigationId=id==='ai-about'?'ai-results':['prompt','workflow','rethlas-osv'].includes(id)?'research-workflow':id;
  for(const section of document.querySelectorAll('main > section'))section.hidden=section.id!==id;
  for(const a of document.querySelectorAll('nav a')){if(a.hash==='#'+navigationId)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
