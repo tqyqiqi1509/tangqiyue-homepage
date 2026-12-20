@@ -82,6 +82,31 @@
 </section>
 <section id="rethlas-osv" aria-labelledby="rethlas-osv-heading" hidden>
 <h2 id="rethlas-osv-heading">About Rethlas-OSV</h2>
+<p class="entry-meta">Added at <time datetime="2026-12-20T11:47:46Z">December 20, 2026, 11:47:46 UTC</time></p>
+<div class="explanation">
+<p>I use Rethlas-OSV to review many results generated with GPT-6-Pro or GPT-6.3-Pro. Taking time, cost, and the coverage of the review into account, I often find it a more reliable practical choice for my work than a Lean formalization that assumes external mathematical results. The experiences below explain this preference.</p>
+<h3>Further reading</h3>
+<ul>
+<li>Rethlas — <a href="https://arxiv.org/abs/2604.03789">original paper</a> and <a href="https://github.com/frenzymath/Rethlas">repository</a>.</li>
+<li>OSVerify — <a href="https://arxiv.org/abs/2610.18089">One-Sided Verification Under Limited Expert Review</a>, by Fan Nie and collaborators, and <a href="https://github.com/OSVerify/OSVerify">repository</a>.</li>
+<li><a href="https://github.com/OSVerify/Rethlas-OSV">Rethlas-OSV repository</a> and <a href="https://srliu.com/blog/rethlas-osv-guide/">Shurui Liu’s desktop guide</a>.</li>
+<li>Shurui Liu’s survey, <a href="https://arxiv.org/abs/2611.29811">Notes on Generative AI for Mathematical Research</a>.</li>
+</ul>
+<h3>Examples and personal experiences</h3>
+<ol>
+<li><p>Liu’s survey reports that OSVerify, using GPT-6-Astra, found errors in each of 11 OpenAI preprints that had passed OpenAI’s internal review. See <a href="https://arxiv.org/html/2611.29811#S1.T2">Table 2</a>.</p></li>
+<li><p>For the Manin constant paper, the same table records 12 rounds of checks with Claude Opus 5.5, Claude Fable 5.1, and Codex using GPT-6 Astra, which found no error. OSVerify using GPT-5.6 Sol subsequently identified an error and suggested repairs. See <a href="https://arxiv.org/html/2611.29811#S1.T2">Table 2</a>.</p></li>
+<li><p>My own MV basis manuscript records two occasions when Rethlas-OSV caught errors that blocked the proof after GPT-6-Pro and Codex had reviewed it. The account also describes the repairs and subsequent review. See <a href="https://hexagonmath.org/pdf/2611.00006v1#page=1">“AI use and scholarly credit,” page 1</a>.</p></li>
+<li><p>On another occasion, I helped someone test AI on an open problem concerning mirror symmetry. After GPT-6-Pro claimed a solution, Codex identified a gap and declined to prepare the manuscript. I returned the gap to GPT-6-Pro for repair. After two such cycles, Codex completed the manuscript, having accepted the argument. Rethlas-OSV then found numerous errors, and the subsequent attempt to repair them proved difficult. This was a test, and I did not continue working on the problem. The subject’s connection with symplectic geometry may also have played a role.</p></li>
+<li><p>I have also used Rethlas-OSV to identify a gap in a manuscript advertised as including Lean code. Rethlas-OSV subsequently supplied a repair, and the revised manuscript passed another Rethlas-OSV review.</p></li>
+</ol>
+<h3>Why I usually choose this workflow</h3>
+<p>The fifth experience, in particular, helps explain my preference. This is my personal assessment, and I welcome corrections.</p>
+<p>Assuming Lean’s kernel is sound, I would want a formalization to cover the mathematical dependencies on which the result rests, including external lemmas, and to express the intended mathematical statement accurately. Establishing those dependencies can require substantial time and tokens. If an external lemma is simply assumed, the formal proof remains conditional on it.</p>
+<p>This matters to me because I have encountered many errors in earlier literature, including published papers, some of them serious. For example, I recently found an error in a paper published in <em>Inventiones Mathematicae</em> that claimed to prove a conjecture, while AI found a counterexample to that conjecture. In areas such as cluster algebras, the formalized infrastructure needed for my projects is also still limited, making formalization less convenient for my current work.</p>
+<p>In my experience, Rethlas-OSV has been more sensitive to errors than direct review with GPT or Claude. It can also trace and rework arguments in cited sources and their earlier dependencies. For my purposes, that broader scrutiny can be more useful than formalizing an argument while accepting its external lemmas as assumptions.</p>
+<p>Rethlas-OSV can consume substantial tokens, but its review time has often been relatively short. These considerations explain why I usually choose it. A successful review gives me additional confidence in a manuscript, while a complete formal proof provides a different kind of assurance through kernel checking.</p>
+</div>
 <a href="#research-workflow">Back to Research Workflow</a>
 </section>
 <section id="ai-discovery" aria-labelledby="ai-discovery-heading" hidden>
