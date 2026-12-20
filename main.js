@@ -30,7 +30,7 @@ async function loadHomepage(){
  if(id)li.append(link('arXiv:'+id,'https://arxiv.org/abs/'+id));
  if(item.description)li.append(rich('p',item.description,'entry-description'));$('publication-list').append(li);
  }
- for(const [items,listId,emptyId] of [[content.aiResults,'ai-list','ai-empty'],[content.representationCounterexamples||[],'counterexample-list','counterexample-empty']]){
+ for(const [items,listId,emptyId] of [[content.aiResults,'ai-list','ai-empty'],[content.representationCounterexamples||[],'counterexample-list','counterexample-empty'],[content.clusterResults||[],'cluster-list','cluster-empty']]){
  $(emptyId).hidden=items.length>0;
  for(const [index,item] of items.entries()){
  if(item.hexagonUrl||item.aixivUrl){
