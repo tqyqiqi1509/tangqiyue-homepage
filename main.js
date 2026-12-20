@@ -30,8 +30,9 @@ async function loadHomepage(){
  if(id)li.append(link('arXiv:'+id,'https://arxiv.org/abs/'+id));
  if(item.description)li.append(rich('p',item.description,'entry-description'));$('publication-list').append(li);
  }
- $('ai-empty').hidden=content.aiResults.length>0;
- for(const [index,item] of content.aiResults.entries()){
+ for(const [items,listId,emptyId] of [[content.aiResults,'ai-list','ai-empty'],[content.representationCounterexamples||[],'counterexample-list','counterexample-empty']]){
+ $(emptyId).hidden=items.length>0;
+ for(const [index,item] of items.entries()){
  if(item.hexagonUrl||item.aixivUrl){
    const primaryUrl=item.hexagonUrl||item.aixivUrl;
    const paper=link((item.hexagonUrl?'Hexagon: ':'aiXiv: ')+primaryUrl.split('/').pop(),primaryUrl);
@@ -45,7 +46,7 @@ async function loadHomepage(){
      entry.append(heading,resources);
      if(item.note)entry.append(rich('p','**Note:** '+item.note,'hexagon-result-note'));
      if(item.verification)entry.append(rich('p','**Verification:** '+item.verification,'hexagon-result-note'));
-     $('ai-list').append(entry);
+     $(listId).append(entry);
      continue;
    }
  }
@@ -71,7 +72,8 @@ async function loadHomepage(){
    }
    body.append(list);
  }
- details.append(body);$('ai-list').append(details);
+ details.append(body);$(listId).append(details);
+ }
  }
 }
 loadHomepage().catch(e=>{$('load-error').textContent=e.message;$('load-error').hidden=false;});

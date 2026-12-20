@@ -37,3 +37,5 @@ nav a,nav a span,nav a[aria-current],.notice .explanation-link{color:#2864b4}nav
 @media(max-width:760px){.prompt-text{padding:18px}}
 
 nav a > span{flex:0 0 2ch;white-space:nowrap;overflow-wrap:normal}
+
+.paper-group{border-top:1px solid var(--line)}.paper-group>summary{font-size:22px;color:var(--accent);padding:20px 28px 20px 0}.paper-group>.results{margin-bottom:24px}
