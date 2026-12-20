@@ -21,7 +21,7 @@ nav a,nav a span,nav a[aria-current],.notice .explanation-link{color:#2864b4}nav
 
 .hexagon-result{border-block:1px solid var(--line);padding:20px 0 24px}.hexagon-result-heading{display:flex;gap:16px;font:inherit;margin:0 0 10px}.hexagon-result-heading .entry-title{margin:0}.hexagon-result-link{margin:0 0 0 32px}
 
-.text-highlight{color:#8b3d22;font-weight:600}
+.text-highlight{color:#8b1a1a;font-weight:600}
 
 .hexagon-result-note{margin:6px 0 0 32px;font-size:.85em;color:var(--muted)}
 
@@ -39,3 +39,5 @@ nav a,nav a span,nav a[aria-current],.notice .explanation-link{color:#2864b4}nav
 nav a > span{flex:0 0 2ch;white-space:nowrap;overflow-wrap:normal}
 
 .paper-group{border-top:1px solid var(--line)}.paper-group>summary{font-size:22px;color:var(--accent);padding:20px 28px 20px 0}.paper-group>.results{margin-bottom:24px}
+
+.text-red{color:#8b1a1a}
